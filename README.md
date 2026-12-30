@@ -23,7 +23,7 @@ The platform is designed to use Amazon EKS to provide a highly
 available, scalable and secure Kubernetes environment for
 containerised frontend and backend applications.
 
-![EKS Cluster Architecture](docs/architecture/eks-cluster-architecture.png)
+![EKS Cluster Architecture](docs/architecture/EKS-cluster-architecture.png)
 
 ### Architecture Components
 
