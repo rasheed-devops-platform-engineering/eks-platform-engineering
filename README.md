@@ -1,8 +1,5 @@
 # eks-platform-engineering
 
-
-# EKS Platform Engineering
-
 ## Project Overview
 
 This project demonstrates the design and implementation
